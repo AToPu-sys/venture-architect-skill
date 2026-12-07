@@ -1,97 +1,80 @@
-# Venture Architect Skill v3
+# Venture Architect Skill v4
 
-**The most ruthless, knowledge-dense Anti-Slop Venture Studio skill for Claude Code, Cursor, Windsurf, Codex & Claude.ai**
+**Ruthless Anti-Slop Venture Studio with forced creativity, design taste & visual thinking**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-Ready-blue)](https://claude.ai/code)
 [![Cursor](https://img.shields.io/badge/Cursor-Compatible-purple)](https://cursor.com)
 [![Stars](https://img.shields.io/github/stars/AToPu-sys/venture-architect-skill?style=social)](https://github.com/AToPu-sys/venture-architect-skill)
 
-> Most AI tools help you generate more ideas.  
-> This one is designed to help you generate **fewer, better, cashflow-oriented** ideas that a solo founder can actually ship and sell.
+> Most AI tools give you more ideas.  
+> This one forces the model to kill neuroslop, then apply real creativity, design taste, and visual clarity — so the surviving ideas feel sharp, distinctive, and actually shippable.
 
 ---
 
-## Why v3 is a different animal
+## What’s new in v4
 
-v3 expands the modular knowledge base so the agent has deep, practical ammunition in every critical phase:
-
-- Live pain mining with high-signal dorks
-- Expanded Slop Graveyard
-- Sharper wedge frameworks
-- **Distribution channels & first-user playbooks**
-- **Pricing psychology for micro-SaaS / indie products**
-- **Battle-tested 48-hour MVP stacks**
-- **Monetization patterns that actually convert**
-- **Validation scripts & outreach templates**
-- **Early kill signals**
-- **Real-world successful wedge examples**
-
-The orchestrator (`SKILL.md`) now explicitly routes the agent to the right reference at the right time. Result: higher signal, less hallucination, more monetizable output.
+- Stronger **neuroslop rejection** baked into the core brain
+- New **Creative Synthesis** phase with forced lateral techniques
+- **Design Taste & Visualization** rules so blueprints describe products people can actually see and feel
+- New references: `creative-synthesis.md`, `design-taste.md`
+- Ideas must now pass both “is this real?” and “is this distinctive and well-designed?”
 
 ---
 
-## Pipeline Overview
+## Pipeline
 
 ```text
-Phase 0     Context & Constraints (silent defaults)
+Phase 0     Context & Constraints
 Phase 1     Live Pain & WTP Mining
 Phase 1.5   Evidence Quality Gate
-Phase 2     Lateral Synthesis + Wedge Design
-Phase 3     Death Gauntlet (Graveyard → Big Tech → Scorecard → Feasibility)
-Phase 3.5   Red-Team Self-Critique
-Phase 4     Blueprint (Pricing + 48h Stack + First-10-Users + Kill Criteria)
+Phase 2     Creative Synthesis + Wedge Design   ← creativity injected here
+Phase 3     Death Gauntlet (Slop → Big Tech → Scorecard → Feasibility)
+Phase 3.5   Red-Team + Design Taste Check
+Phase 4     Blueprint (Pricing + Stack + First-10 + Kill Criteria + Visual Description)
 ```
 
 ---
 
-## One-Click Install
+## Install
 
-### Claude Code
 ```bash
 npx skills add AToPu-sys/venture-architect-skill
 ```
 
-### Cursor / Windsurf
-Copy `skills/venture-architect/` into your skills directory.
-
-### Claude.ai / Custom GPTs
-Upload the full `skills/venture-architect/` folder as project knowledge.
+Cursor / Windsurf: put `skills/venture-architect/` into your skills folder.  
+Claude.ai / GPTs: upload the full folder.
 
 ---
 
-## Knowledge Architecture
+## Knowledge Base
 
 ```text
 skills/venture-architect/
-├── SKILL.md                          # Orchestrator (brain)
+├── SKILL.md
 └── references/
-    ├── slop-graveyard.md             # Dead patterns + pivots
-    ├── pain-mining-queries.md        # Search operators
-    ├── wedge-frameworks.md           # Entry strategies
-    ├── distribution-channels.md      # Where first users actually are
-    ├── pricing-psychology.md         # How to price for indie/SaaS
-    ├── 48h-mvp-stacks.md             # Boring stacks that ship fast
-    ├── monetization-patterns.md      # Models that convert
-    ├── validation-scripts.md         # Outreach & test scripts
-    ├── kill-signals.md               # Early death indicators
-    └── successful-wedges.md          # Real examples that worked
+    ├── slop-graveyard.md
+    ├── pain-mining-queries.md
+    ├── wedge-frameworks.md
+    ├── successful-wedges.md
+    ├── creative-synthesis.md      ← NEW
+    ├── design-taste.md            ← NEW
+    ├── distribution-channels.md
+    ├── pricing-psychology.md
+    ├── 48h-mvp-stacks.md
+    ├── monetization-patterns.md
+    ├── validation-scripts.md
+    └── kill-signals.md
 ```
 
 ---
 
 ## Philosophy
 
-- Mine pain. Never invent it.
-- Hide the AI. Prefer Zero-UI, CLI, ambient, extension, webhook.
-- Kill most ideas. Output only the strongest two.
-- Every blueprint must be shippable by a solo founder in ~48 hours and have a realistic path to the first 10 users at $0.
-- Final answer always matches the language of the user’s request.
+- Kill neuroslop first.
+- Then force creativity on top of real pain.
+- Design and visualization are not decoration — they are part of the product hypothesis.
+- AI stays under the hood. The product should feel inevitable and sharp.
+- Final answer always in the user’s language.
 
----
-
-## License
-
-MIT. Use it to build real products. Do not use it to generate more neuroslop.
-
-Built for people who want cashflow, not just idea lists.
+MIT. Build real things.
