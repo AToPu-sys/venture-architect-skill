@@ -1,28 +1,26 @@
-# Pain Mining Queries
+# Pain Mining Queries (High-Signal)
 
-Production-grade search patterns for discovering real frustration and willingness-to-pay signals.  
-Use these as templates. Replace placeholders in `[brackets]`. Run multiple variations. Prefer recent results (past 12–24 months) unless hunting for long-standing abandoned projects.
+Templates for discovering real frustration and willingness-to-pay. Replace `[brackets]`. Prefer recent results. Run multiple variations. Quantity of searches matters less than quality of evidence captured.
 
 ---
 
-## 1. Reddit — Frustration & Willingness-to-Pay
+## 1. Reddit — Frustration & Money Signals
 
 ```
-site:reddit.com "I would pay" OR "I'd pay" OR "willing to pay" OR "take my money" [domain or tool]
-site:reddit.com "is there a tool" OR "looking for a tool" OR "alternative to" [pain point]
-site:reddit.com "hate" OR "sucks" OR "nightmare" OR "hell" (Salesforce OR Jira OR Notion OR QuickBooks OR HubSpot OR Zendesk)
-site:reddit.com "Excel" OR "spreadsheet" OR "Google Sheet" ("I built" OR "we use" OR "maintaining") (automation OR script OR macro)
+site:reddit.com "I would pay" OR "I'd pay" OR "willing to pay" OR "take my money" [domain]
+site:reddit.com "is there a tool" OR "looking for a tool" OR "alternative to" [pain]
+site:reddit.com "hate" OR "sucks" OR "nightmare" OR "hell" (Salesforce OR Jira OR Notion OR QuickBooks OR HubSpot OR Zendesk OR Workday)
+site:reddit.com ("Excel" OR "Google Sheet" OR "spreadsheet") ("I built" OR "we use" OR "maintaining" OR "macro" OR "script")
 site:reddit.com "self-hosted" OR "open source" ("I wish" OR "missing" OR "abandoned" OR "no longer maintained")
-site:reddit.com/r/SaaS OR site:reddit.com/r/Entrepreneur OR site:reddit.com/r/startups "validated" OR "paying customers" OR "MRR"
-site:reddit.com "workaround" OR "Rube Goldberg" OR "duct tape" [process]
+site:reddit.com "workaround" OR "Rube Goldberg" OR "duct tape" OR "held together" [process]
+site:reddit.com/r/SaaS OR site:reddit.com/r/Entrepreneur OR site:reddit.com/r/startups ("paying customers" OR "MRR" OR "validated")
 ```
 
-Industry-specific examples:
-
+Vertical examples:
 ```
-site:reddit.com/r/sysadmin OR site:reddit.com/r/msp ("billing" OR "invoicing" OR "ticketing") ("manual" OR "painful" OR "hate")
-site:reddit.com/r/webdev OR site:reddit.com/r/javascript ("boilerplate" OR "scaffolding" OR "I always have to")
-site:reddit.com/r/accounting OR site:reddit.com/r/bookkeeping ("QuickBooks" OR "Xero") ("export" OR "reconciliation" OR "nightmare")
+site:reddit.com/r/sysadmin OR site:reddit.com/r/msp ("billing" OR "ticketing" OR "invoicing") ("manual" OR "painful")
+site:reddit.com/r/webdev OR site:reddit.com/r/devops ("boilerplate" OR "I always have to" OR "sick of")
+site:reddit.com/r/accounting ("QuickBooks" OR "Xero") ("export" OR "reconciliation" OR "API")
 ```
 
 ---
@@ -33,37 +31,32 @@ site:reddit.com/r/accounting OR site:reddit.com/r/bookkeeping ("QuickBooks" OR "
 site:news.ycombinator.com "Ask HN" ("tool for" OR "alternative to" OR "how do you")
 site:news.ycombinator.com "I would pay" OR "take my money" OR "shut up and take my money"
 site:news.ycombinator.com "abandoned" OR "unmaintained" OR "looking for maintainer"
-site:news.ycombinator.com "Excel" OR "spreadsheet" ("business" OR "ops" OR "finance")
-site:news.ycombinator.com "Show HN" ("I built" OR "side project") (comment saturation or high engagement)
+site:news.ycombinator.com ("Excel" OR "spreadsheet") ("ops" OR "finance" OR "business")
 ```
 
-Also search via HN Algolia:
-
+Algolia shortcuts:
 ```
 https://hn.algolia.com/?q=%22I%20would%20pay%22&sort=byDate
 https://hn.algolia.com/?q=abandoned%20OR%20unmaintained&sort=byDate
+https://hn.algolia.com/?q=%22internal%20tool%22&sort=byDate
 ```
 
 ---
 
-## 3. GitHub — Abandoned Demand & Issue Pain
+## 3. GitHub — Abandoned Demand & Payment Language
 
 ```
 "I would pay" OR "happy to pay" OR "willing to sponsor" OR "looking for paid support" is:issue is:open
 "abandoned" OR "unmaintained" OR "looking for maintainer" is:issue is:open stars:>100
-stars:>500 pushed:<2024-01-01 is:public  # high-star, low-activity candidates
-"is there any way" OR "how can I" OR "feature request" label:enhancement is:open comments:>10
-"fork" "maintained" "private" OR "we maintain our own" is:issue
+stars:>500 pushed:<2024-06-01 is:public archived:false
+"we maintain our own fork" OR "private fork" is:issue
+label:enhancement is:open comments:>15 stars:>200
 ```
 
-Useful GitHub search UI filters:
-- `is:public archived:false stars:>200 pushed:<2023-06-01`
-- Sort by recently updated issues on high-star repos that have gone quiet.
-
-Look inside popular repos for:
-- Long-running open issues with many 👍
-- Comments saying “we built an internal tool for this”
-- Discussions about paid hosted versions that never appeared
+Look for:
+- High-star repos with stagnant commits but active issue commentary
+- Issues with many 👍 and payment language
+- Discussions of paid hosted versions that never materialized
 
 ---
 
@@ -71,59 +64,45 @@ Look inside popular repos for:
 
 ```
 "I would pay" OR "take my money" OR "someone build" (tool OR app OR SaaS OR script)
-"looking for a tool" OR "any tool that" OR "alternative to" -filter:replies
-"Excel" OR "Google Sheets" ("automation" OR "script" OR "hate")
+"looking for a tool" OR "any tool that" OR "alternative to" since:2025-01-01
 "Salesforce" OR "Jira" OR "Notion" OR "Airtable" ("sucks" OR "too expensive" OR "overkill")
-```
-
-Also monitor:
-- Lists of indie hackers and indie makers
-- Posts from people complaining about internal tools
-
----
-
-## 5. Product Hunt, Indie Hackers, Forums
-
-```
-site:producthunt.com "I wish" OR "missing feature" OR "would be perfect if"
-site:indiehackers.com "I would pay" OR "validated idea" OR "paying customers"
-site:news.ycombinator.com OR site:reddit.com "internal tool" OR "we built our own"
+"Excel" OR "Google Sheets" ("automation" OR "hate" OR "nightmare")
 ```
 
 ---
 
-## 6. Excel / Script / Internal Tool Proxies
-
-These are high-signal because people already invest time or money:
+## 5. Internal Tools, Scripts & No-Code Proxies (High WTP Signal)
 
 ```
-"Google Apps Script" OR "Excel VBA" OR "Airtable script" OR "Notion API" ("I wrote" OR "I built" OR "shared")
-"Zapier" OR "Make.com" OR "n8n" ("too expensive" OR "hitting limits" OR "complex")
-"internal tool" OR "admin dashboard" OR "ops tool" ("we use" OR "I maintain")
+"Google Apps Script" OR "Excel VBA" OR "Airtable script" OR "Notion API" ("I wrote" OR "I built")
+"Zapier" OR "Make.com" OR "n8n" ("too expensive" OR "hitting limits" OR "complex" OR "brittle")
 "Retool" OR "Appsmith" OR "Budibase" ("expensive" OR "limited" OR "self-hosted")
+"internal tool" OR "admin dashboard" OR "ops tool" ("we built" OR "I maintain")
 ```
+
+These are gold because people are already spending time or money.
 
 ---
 
-## 7. Big Tech / Enterprise Pain
+## 6. Enterprise / Big Suite Pain
 
 ```
-"Salesforce" ("too complex" OR "too expensive" OR "admin" OR "technical debt")
+"Salesforce" ("too complex" OR "too expensive" OR "technical debt" OR "admin")
 "Jira" ("workflow" OR "permissions" OR "slow" OR "hate")
-"Notion" ("database" OR "permissions" OR "slow" OR "moved to")
-"QuickBooks" OR "Xero" OR "NetSuite" ("integration" OR "export" OR "API" OR "pain")
+"Notion" ("database" OR "permissions" OR "slow" OR "moved away")
+"QuickBooks" OR "Xero" OR "NetSuite" ("integration" OR "export" OR "API pain")
 "Workday" OR "ServiceNow" OR "SAP" ("implementation" OR "consultant" OR "nightmare")
 ```
 
 ---
 
-## Execution Tips for the Agent
+## Execution Rules for the Agent
 
-1. Run at least 6–8 targeted searches across different platforms before synthesizing.
-2. Prefer primary evidence (quotes, issue counts, upvote scores) over summaries.
-3. Note the date of the complaint. Pain that is still being voiced in 2025–2026 is more valuable.
-4. Distinguish between “people complain” and “people already pay or spend serious time”. The latter is gold.
-5. When you find an abandoned high-star repo, open the issue tracker and the fork network. That is often where the real demand hides.
-6. Save 3–5 concrete pieces of evidence per promising pain cluster. You will need them for the Scorecard.
+1. Run a minimum of 6–8 targeted searches across platforms before synthesizing.
+2. Prefer primary evidence (quotes, counts, dates) over summaries.
+3. Recent pain (2025–2026) > old pain, unless it is a long-standing abandoned high-star project.
+4. Distinguish “people complain” from “people already pay or burn serious time”. Only the latter strongly supports willingness-to-pay.
+5. When you find a high-star abandoned repo, inspect the issue tracker and forks. Demand often hides there.
+6. Keep 4–6 concrete evidence items per promising pain cluster for the Scorecard and Blueprint.
 
-These queries are starting points. Adapt ruthlessly to the domain the user is exploring.
+Adapt queries aggressively to the domain under exploration. Generic searches produce generic ideas.

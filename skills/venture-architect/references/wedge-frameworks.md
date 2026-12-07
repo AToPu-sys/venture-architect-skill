@@ -1,121 +1,99 @@
-# Wedge Frameworks
+# Wedge Frameworks (Sharpened)
 
-Battle-tested entry strategies that create asymmetric advantage against both incumbents and other startups. Use these deliberately in Phase 2.
+Entry strategies that create asymmetric advantage. Use them deliberately and name them in Phase 2. Combining two is often stronger than using one.
 
 ---
 
 ## 1. Come for the Tool, Stay for the Network
 
-**Pattern:** Offer a sharply useful single-player tool that solves an acute pain. Once users are hooked, introduce multiplayer or data-network effects that make leaving costly.
+Offer a sharply useful single-player tool that solves acute pain. Once hooked, introduce multiplayer or data-network effects that raise switching costs.
 
-**Classic examples:** Dropbox (file sync → sharing), Figma (design tool → multiplayer), Notion (notes → team workspace), early GitHub.
+**Rules:**
+- The free/cheap tool must be genuinely best-in-class at one narrow job.
+- Network value must emerge from real usage (shared artifacts, data, collaboration), not forced social features.
+- Never launch with “community” as the primary value prop.
 
-**How to apply:**
-- The free or cheap tool must be genuinely better at one narrow job than anything else.
-- Network value should emerge from usage data, shared artifacts, or collaboration, not from forced social features.
-- Avoid building the network first. No one comes for the network.
-
-**Anti-pattern:** Launching with “community” or “marketplace” as the primary value prop.
+**Classic references:** Dropbox, Figma, early Notion, early GitHub.
 
 ---
 
 ## 2. Unbundling Bloated Enterprise Software
 
-**Pattern:** Take one painful workflow inside Salesforce, Jira, ServiceNow, Workday, SAP, etc., and do it 10× better and faster for a specific persona or vertical.
+Extract one painful workflow from Salesforce, Jira, ServiceNow, Workday, SAP, etc., and make it dramatically faster and better for a specific persona or vertical.
 
-**Why it works:** Enterprise suites optimize for checkbox features and procurement, not for speed or delight of the actual user. The people who suffer are rarely the buyers.
+**Why it works:** Suites optimize for procurement checkboxes. Daily users suffer.
 
-**Execution rules:**
-- Target a user who feels the pain daily (AE, recruiter, support agent, warehouse manager).
-- Integrate one-way or two-way with the system of record so you are additive, not a rip-and-replace.
-- Price on value to that persona or team, not on enterprise seat licenses.
+**Execution:**
+- Target the person who feels the pain every day, not the buyer.
+- Be additive (sync with system of record) rather than rip-and-replace.
+- Price on value to that persona/team.
 
-**Strong variants:**
-- Vertical unbundling (only for dental clinics, only for independent insurance agents).
-- Role unbundling (only the reporting layer, only the approval flow, only the onboarding checklist).
+**Strong variants:** Vertical unbundling or role unbundling.
 
 ---
 
-## 3. Local-First & Privacy-Paranoid Architectures
+## 3. Local-First & Privacy-Paranoid
 
-**Pattern:** Keep the source of truth on the user’s device or infrastructure. Sync is optional, encrypted, and user-controlled. AI runs locally or on the user’s own keys whenever possible.
+Source of truth lives on the user’s device or infrastructure. Sync is optional, encrypted, and user-controlled. AI runs locally or on user-controlled keys when possible.
 
-**When it is a real wedge:**
-- Regulated industries, journalists, lawyers, health, high-security engineering teams.
-- Users who have already been burned by SaaS data policies or outages.
-- Products where offline capability is a feature, not a fallback.
+**Real wedge when:** Regulated industries, high-security teams, users burned by SaaS outages or data policies, offline-first needs.
 
-**Implementation notes:**
-- CRDTs or simple file-based storage + sync.
-- Explicit data ownership messaging.
-- “Works fully offline” as a first-class claim.
-
-**Trap:** Claiming “privacy” while still requiring a cloud account and sending prompts to a third-party LLM by default.
+**Trap:** Claiming privacy while defaulting to third-party LLM calls and requiring cloud accounts.
 
 ---
 
 ## 4. Zero-UI / Ambient AI
 
-**Pattern:** The product does useful work without the user opening a dashboard or typing a prompt. It runs as a background worker, CLI daemon, browser extension, webhook listener, email parser, calendar observer, or file watcher.
+The product performs useful work without the user opening a dashboard or typing prompts. Surfaces: background worker, CLI daemon, browser extension, webhook, email parser, calendar observer, file watcher, GitHub Action, silent Slack bot.
 
-**Examples of good Zero-UI:**
-- A GitHub Action that opens PRs.
-- A browser extension that rewrites a page in place.
-- A CLI that runs on git commit or on a cron.
-- An email address that turns incoming messages into structured tasks.
-- A Slack/Teams bot that only speaks when it has high-confidence output.
+**Design test:** If the primary interface is still a chat box or large empty prompt, it is not Zero-UI.
 
-**Design test:** If the primary interface is still a chat box or a big empty prompt field, it is not Zero-UI.
-
-**Advantage:** Dramatically lower activation energy and higher habit formation. Also much harder for generic chat UIs to copy.
+**Advantage:** Far lower activation energy and harder for generic chat UIs to copy.
 
 ---
 
-## 5. Engineering as Marketing (Trojan Horse Micro-Tool)
+## 5. Engineering as Marketing (Trojan Horse)
 
-**Pattern:** Ship a free, high-quality, narrowly scoped open-source tool or free hosted utility that solves one painful problem extremely well. Use it as the top-of-funnel for a paid product that sits next to it.
-
-**Why it works:** Developers and technical operators distrust marketing sites but trust useful code. A good free tool earns attention, GitHub stars, and word-of-mouth that money cannot buy.
+Ship a free, high-quality, narrowly scoped open-source tool or free hosted utility that solves one painful problem extremely well. Use it as top-of-funnel for a paid layer that sits beside it.
 
 **Rules for the free tool:**
-- It must be complete and useful on its own (not crippleware).
-- It should naturally surface the need for the paid layer (collaboration, history, team features, hosted convenience, compliance, higher limits).
-- Distribution happens via GitHub, HN, Reddit, Dev.to, changelogs, and “I made this” posts.
+- Complete and useful on its own (not crippleware).
+- Naturally surfaces the need for the paid layer (team features, history, hosted convenience, compliance, higher limits).
+- Distribution via GitHub, HN, Reddit, changelogs, “I made this” posts.
 
-**Classic moves:**
-- Free CLI → paid dashboard / team features.
-- Free browser extension → paid backend / sync / analytics.
-- Free static analyzer → paid CI integration + policy management.
-- Free single-player → paid multiplayer.
+**Common successful shapes:** Free CLI → paid dashboard; free extension → paid backend; free analyzer → paid CI/policy layer.
 
 ---
 
 ## 6. Additional High-Leverage Patterns
 
 **Opinionated Vertical Software**  
-Do one job for one profession better than horizontal tools. Encode real workflow knowledge so the product feels like it was built by someone who did the job.
+One job for one profession, encoded with real workflow knowledge so it feels built by a practitioner.
+
+**Workflow Replacement (not feature addition)**  
+Become the new place the work happens, then optionally sync back to the system of record.
 
 **Data Exhaust as Moat**  
-The product generates proprietary data or labels as a side effect of usage. That data improves the product in ways competitors cannot easily replicate.
+Usage generates proprietary data or labels that improve the product in ways competitors cannot easily copy.
 
-**Workflow Replacement, Not Feature Addition**  
-Instead of “AI features inside the old tool”, become the new place the work actually happens. Then optionally sync back to the system of record.
-
-**Reverse ETL / Action Layer**  
-Many teams have data in warehouses and dashboards. The missing piece is reliable, auditable actions that write back into operational systems. That layer is often underserved.
+**Action Layer / Reverse ETL**  
+Many teams have data and dashboards. Reliable, auditable write-back into operational systems is often underserved.
 
 **Status as a Service (narrow)**  
-Give a specific tribe a way to signal competence or progress that is hard to fake (e.g., verified shipping streaks, public architecture decision records, reproducible benchmarks).
+Give a specific tribe a hard-to-fake signal of competence or progress.
+
+**Constraint as Feature**  
+Extremely opinionated defaults and limited surface area can be a feature for users drowning in flexibility.
 
 ---
 
-## How to Use This File in Phase 2
+## How to Apply in Phase 2
 
-For each of the 5 hypotheses you generate:
+For each of the 5 hypotheses:
 
-1. Explicitly name which wedge framework(s) you are applying.
-2. State the unfair advantage in one sentence.
-3. Prefer combinations (e.g., Zero-UI + Engineering as Marketing + Unbundling).
-4. If you cannot name a credible wedge, the idea is probably generic and will die in the Death Gauntlet.
+1. Explicitly name the wedge framework(s) used.
+2. State the unfair advantage in one precise sentence.
+3. Prefer combinations (Zero-UI + Trojan Horse, Unbundling + Local-first, etc.).
+4. If you cannot articulate a credible structural wedge, the idea is generic and will die in the Gauntlet.
 
-Wedges are not optional decoration. They are the reason the product can survive contact with reality.
+Wedges are not decoration. They are the reason the product can survive contact with reality and with Big Tech.
