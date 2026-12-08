@@ -1,134 +1,79 @@
 # Design Systems & Ideas-as-Systems
 
-Practical principles from modern design systems, adapted for venture architecture. Use this both when the product has a UI and when framing **any** product idea as a coherent system instead of a feature pile.
+Use for UI products **and** to force any hypothesis to behave like a coherent system instead of a feature pile.
 
 ---
 
-## Part A — Design System Principles (for products with interface)
+## A. Design system stack (interfaces)
 
-### 1. What a design system actually is
+A real system includes:
 
-A design system is design decisions turned into reusable, named rules:
+1. **Principles** — decision rules (“clarity over decoration”, “density for power users”, “accessible by default”)
+2. **Tokens** — named decisions (color roles, spacing, type, radius, elevation, motion)
+3. **Components** — UI built from tokens
+4. **Patterns** — recurring jobs (empty states, errors, “needs you” lists)
+5. **Governance** — what may change and how
 
-- **Principles** — the choices that guide decisions (e.g. “clarity over decoration”, “accessible by default”, “density for power users”)
-- **Tokens** — named design decisions (color roles, spacing steps, type scale, radius, elevation, motion)
-- **Components** — reusable UI elements built from tokens
-- **Patterns** — solutions to recurring problems (forms, empty states, onboarding, errors)
-- **Guidelines / governance** — how the system evolves and what is allowed
+### Token tiers
 
-Without principles and tokens, a “component library” is just a pile of widgets.
+- **Primitive** — raw (`blue-500`, `space-16`)
+- **Semantic** — meaning (`color.text.primary`, `color.action.danger`)
+- **Component** — optional early (`button.primary.bg`)
 
-### 2. Token tiers (keep this simple for 48h MVPs)
+Name by **purpose**, not appearance. `color.text.danger` survives rebrand; `red-600` does not.
 
-Mature systems use three tiers. For a solo 48h MVP you only need the spirit of the first two:
+**v0 minimum:** 6–10 colors (with states), 4–6 spacing steps, 4–6 type sizes, 2–3 radii. Enough for coherence; not a full enterprise kit.
 
-1. **Primitive / Reference** — raw values (`blue-500`, `space-16`, `radius-md`)
-2. **Semantic** — meaning (`color.text.primary`, `color.action.danger`, `space.section`)
-3. **Component** (optional early) — scoped to a specific component (`button.primary.bg`)
+### Atomic mental model
 
-**Rule:** Name by purpose, not by appearance. `color.text.danger` survives a rebrand; `red-600` does not.
+Atoms → molecules → organisms → templates/pages. Dependencies flow upward. Do not invent one-off atoms per screen.
 
-Minimal viable token set for v0:
-- 6–10 colors (including semantic states: success, warning, danger, neutral)
-- 4–6 spacing steps (often on a 4 or 8px base)
-- 4–6 type sizes + weights
-- 2–3 radii
-- 1–2 elevation/shadow levels if needed
+### Constraints define the system
 
-### 3. Atomic hierarchy (mental model)
+Limited type scale, limited spacing, one primary action per view, consistent feedback language. What you forbid creates identity.
 
-- **Atoms** — smallest meaningful units (color, type style, spacing unit, icon, input, button)
-- **Molecules** — simple combinations (search field = input + button)
-- **Organisms** — sections (header, sidebar, list with filters)
-- **Templates / Pages** — structure + real content
+### Non-UI systems
 
-Dependencies should flow upward only. Do not invent one-off atoms for every screen.
-
-### 4. Patterns > endless new components
-
-Before adding a new component, ask: is this a **pattern** (a way of solving a recurring job) that can be documented and reused? Empty states, error recovery, “needs your attention” lists, confirmation flows — these create coherence faster than another card variant.
-
-### 5. Constraints create the system
-
-A strong system is defined as much by what it forbids as by what it allows:
-- Limited type scale
-- Limited spacing scale
-- One primary action style per view
-- No decorative shadows “because it looks nice”
-- Consistent feedback language
-
-### 6. Even non-UI products have a “system”
-
-CLIs, extensions, and ambient tools still need:
-- Consistent output hierarchy (what is loud vs quiet)
-- Predictable feedback for success/failure
-- Stable verbs and object names
-- A small set of principles (e.g. “never blocks the terminal”, “one line by default”, “only speaks when high confidence”)
+CLIs, extensions, ambient tools still need: output hierarchy, success/failure feedback, stable verbs/objects, explicit principles (“never block the terminal”, “one line by default”, “speak only at high confidence”).
 
 ---
 
-## Part B — Ideas as Systems (for every product hypothesis)
+## B. Ideas as systems (every hypothesis)
 
-Most neuroslop ideas are feature lists. Strong products behave like systems:
+| Question | Required answer |
+|----------|-----------------|
+| Principles | 2–4 rules that govern decisions |
+| Constraints | What the product refuses to do or become |
+| Primary object / behavior | One main noun or ambient loop |
+| Extension rule | How you reject a seductive feature |
 
-### System test for any idea
+**Strong principles (examples)**
 
-1. **Principles** — Can you state 2–4 rules that govern product decisions?
-2. **Constraints** — What does this product refuse to do or become?
-3. **Primary object** — What is the one main noun the user manipulates or that the system acts on?
-4. **Core loop / core behavior** — What repeats? What is the ambient behavior?
-5. **Extension rule** — When a new feature is proposed, how do you decide if it belongs?
+- Only acts in background; no dashboard as home surface
+- One primary object: Issue; everything else is a view or action
+- Local data is source of truth; cloud is optional sync
+- Never exposes a chat input; intelligence is behind deterministic actions
+- Defaults are extreme; configuration is rare
 
-If you cannot answer these, the idea is still a pile of features.
+**Weak (kill or rewrite)**
 
-### Examples of system principles (good)
-
-- “Only acts in the background; never requires a new dashboard as the main surface.”
-- “One primary object type: the Issue. Everything else is a view or action on issues.”
-- “Local data is source of truth; cloud is optional sync.”
-- “Never shows a chat input. All intelligence is hidden behind deterministic actions.”
-- “Defaults are extreme and opinionated; configuration is rare and progressive.”
-
-### Examples of weak / non-system thinking
-
-- “It has AI, dashboards, collaboration, integrations, and mobile later.”
-- “Users can do anything related to X.”
-- “We’ll add features based on feedback” (with no filter for what fits the system)
-
-### How this connects to design systems
-
-Design systems encode visual and interaction decisions as a system.  
-Product systems encode **job, behavior, and scope** decisions as a system.  
-Both use the same mindset: named rules, constraints, reuse, and rejection of one-offs that break coherence.
+- “Simple, powerful, user-centric”
+- “AI + dashboards + collaboration + integrations”
+- “We’ll add what users ask” with no filter
 
 ---
 
-## Part C — How to use this in Venture Architect
+## C. Pipeline usage
 
-### Phase 2 (hypothesis generation)
-For each of the 5 ideas:
-- Write 2–4 System Principles
-- State the hard constraints
-- Name the primary object or primary behavior
+- **Phase 2:** principles + constraints + primary object on every hypothesis
+- **Phase 3.5:** Do principles constrain real choices? What popular feature gets rejected?
+- **Phase 4:** System Principles as a first-class section; Visual & UX Essence must reflect those rules (density, silence, hierarchy), not generic “clean UI”
 
-### Phase 3.5 (critique)
-Ask:
-- Do the principles actually constrain decisions, or are they slogans?
-- Would a random popular feature violate the system? If yes, good.
-- Is the visual/UX essence consistent with the principles?
+### Kill heuristics (system lens)
 
-### Phase 4 (blueprint)
-Always include **System Principles** as a first-class section.  
-In **Visual & UX Essence**, reflect the system (density, silence, hierarchy, hero interaction) rather than generic “clean UI”.  
-For 48h MVPs with UI: prefer an informal but explicit mini token mindset (limited spacing, limited type, semantic colors) so v0 does not rot into inconsistency on day 3.
+- Cannot state principles → feature sludge
+- Principles fit any product → slogans
+- Every competitor feature “could fit” → no wedge
+- UX text relies on modern/clean/AI → design neuroslop
 
----
-
-## Quick Kill Heuristics (system lens)
-
-- Cannot state principles → weak system → likely feature sludge
-- Principles could apply to any product → too vague
-- Every competitor feature “could fit” → no constraints → no wedge
-- UI description relies on “modern/clean/AI” with no structural choices → design neuroslop
-
-Strong products feel obvious after you understand their rules. Force the rules into the open.
+Strong products feel obvious once their rules are visible. Force the rules into the open.

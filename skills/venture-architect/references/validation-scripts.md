@@ -1,78 +1,36 @@
-# Validation Scripts & Outreach Templates
+# Validation Scripts
 
-Concrete language for testing demand before or right after building. Use in First-10-Users playbooks and early validation.
+Talk about pain and current workaround first, not your solution. Ask for costs (time/money) and triggers, not “would you use this?”.
 
----
-
-## Principles
-
-- Talk about the pain and the current workaround, not your solution first.
-- Ask for stories and specific costs (time/money), not “would you use this?”.
-- Prefer channels where the pain is already being discussed.
-- Goal of first conversations: understand severity + current spend + trigger events.
-
----
-
-## Short Outreach (DM / Email / Reddit reply)
+## Short outreach
 
 ```
-Hey — saw your comment about [specific pain]. 
-I’m researching how people currently handle this. 
-Mind if I ask how you’re dealing with it today and roughly how much time/money it costs you?
+Saw your comment about [specific pain]. Researching how people handle this today.
+Mind sharing what you do now and rough time/money cost?
 ```
 
 ```
-I’m building a small tool that [one-sentence job]. 
-Not selling anything yet — just trying to find out if the pain is real enough. 
-Would you be open to a 10-minute call or even just a quick reply on how you handle this now?
+Building a small tool that [one-sentence job]. Not selling yet—checking if pain is real.
+Open to a 10-min call or a quick reply on your current workaround?
 ```
 
----
+## Forum angle
 
-## Reddit / Forum Post Angle
+Title: How are you handling [specific job] today?  
+Body: Hit [pain]. Options seem to be [A] or [expensive B]. What do people here actually do, and is it painful enough to pay for simpler? Not promoting—researching.
 
-```
-Title: How are you currently handling [specific painful job]?
+## Qualification
 
-Body:
-I keep running into [pain]. Current options seem to be [workaround A] or [expensive/tool B].
-
-Curious what people here actually do day-to-day and whether it’s painful enough that you’d pay for something simpler.
-
-Not promoting anything — just researching.
-```
-
----
-
-## Show HN / Launch Comment Framing
-
-- Lead with the exact job and the before state.
-- Show a screenshot or 15-second GIF of the core action.
-- Mention it was built because existing solutions were [specific complaint].
-- Ask for the most annoying part of the current workflow.
-
----
-
-## Qualification Questions (use in calls or threads)
-
-1. How do you solve this today?
-2. What do you hate most about the current way?
-3. How often does this pain occur?
-4. Have you paid (or almost paid) for anything related to this?
+1. How do you solve it today?  
+2. What do you hate most?  
+3. How often?  
+4. Paid or almost paid for anything related?  
 5. What would make you switch tomorrow?
 
----
+## Red flags
 
-## Red Flags in Conversations
+“Sounds cool”; “I’d use it if free”; vague interest; “ping me when ready” + silence.
 
-- “Sounds cool” with no follow-up questions
-- “I’d use it if it was free”
-- Vague interest with no specific trigger or current cost
-- “Let me know when it’s ready” and silence
+## Green flags
 
-## Green Flags
-
-- They describe the pain better than you do
-- They already pay for a worse solution or spend real time weekly
-- They ask about pricing or timeline unprompted
-- They introduce you to someone else who has the same problem
+They describe pain better than you; already pay or burn real weekly time; ask price/timeline unprompted; intro others with same pain.

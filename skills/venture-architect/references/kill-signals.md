@@ -1,55 +1,38 @@
-# Early Kill Signals
+# Kill Signals
 
-Observable indicators that an idea should be abandoned or heavily pivoted. Use during Death Gauntlet, Red-Team, and when writing Kill Criteria.
+## Immediate (Phase 3)
 
----
+- Graveyard / neuroslop match
+- Platform owns core job at good-enough quality
+- ≥ 5 strong free alternatives
+- Team or > 48h for strong solo to useful v0
+- Primary UI is generic chat with no wedge
+- No channel where first 10 users already gather
+- Depends on deep habit change with no force
 
-## Immediate Kill Signals (Phase 3)
+## Validation (first 2–3 weeks)
 
-- Matches or closely resembles an entry in the Sloop Graveyard
-- Core job already owned at “good enough” quality by Apple / Google / OpenAI / Microsoft / major incumbent
-- ≥ 5 living free alternatives with real usage
-- Requires a team or > 48 hours for a strong solo developer to reach useful v0
-- Primary interface is a generic chat box with no strong wedge
-- No clear community or channel where the first 10 users already congregate
-- Depends on changing a deep user habit with no forcing function
+- 20–40 qualified talks, zero strong pay intent
+- “Like it” but no trigger to start
+- Free tier of incumbent “good enough” for everyone
+- Cannot get 10 people to try a rough build at $0 effort
+- Big Tech ships native covering ~80% of value
 
----
+## Post-launch
 
-## Fast Validation Kill Signals (first 2–3 weeks)
+- Activation high, D7/D30 retention near zero
+- Support/edge cases exceed solo capacity
+- Survival requires unsustainable feature pace
+- Well-funded free clone of same direction
+- Ashamed of quality needed to keep users
 
-- 20–40 qualified conversations produce zero “I would pay” or equivalent strong intent
-- People like the idea but none can describe a specific trigger when they would start using it
-- Every potential user says the free tier of an existing tool is “good enough”
-- You cannot acquire 10 people willing to try a rough version at $0 effort from your side
-- Big Tech announces or ships a native feature that covers 80%+ of the value
+## Soft (pay attention)
 
----
+- Feature-adding because core loop is not sticky
+- Usage only from never-pay segment with no conversion path
+- Only distribution channel is one you can lose
+- Pricing talks collapse to “make it free”
 
-## Post-Launch Kill Signals
+## In blueprints
 
-- Activation is high but retention at day 7 / day 30 is near zero
-- Support burden or edge cases explode beyond what a solo founder can handle
-- Customers only stay if you keep adding features at a pace you cannot sustain
-- A well-funded competitor ships a free version that is directionally the same
-- You are ashamed of the quality required to keep the current users happy
-
----
-
-## Soft Signals That Deserve Serious Attention
-
-- You keep adding features because the core loop is not sticky
-- Most usage comes from people who will never pay (and you have no path to convert or cut them)
-- The only distribution channel that works is one you will lose access to
-- Pricing conversations consistently collapse to “can it be free?”
-
----
-
-## How to Use in Blueprints
-
-Every final idea must list 3–5 concrete, observable Kill Criteria drawn from the categories above. Examples:
-
-- “No paying customer after 40 qualified conversations”
-- “Cannot get 10 active users within 21 days at $0 acquisition cost”
-- “Major platform ships native support covering the core job”
-- “Support volume exceeds 5 hours/week while under $2k MRR”
+List 3–5 **observable** criteria, e.g. no paying user after 40 qualified conversations; < 10 active users in 21 days at $0; platform ships native at comparable friction; support > 5h/week while < $2k MRR.
