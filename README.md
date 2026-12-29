@@ -57,6 +57,7 @@ skills/venture-architect/
 └── references/
     ├── quality-bar.md       # Good vs bad output examples
     ├── slop-graveyard.md
+    ├── originality-anti-slop.md  # Similarity checks, evidence labels, and redesign rules
     ├── pain-mining-queries.md
     ├── wedge-frameworks.md
     ├── successful-wedges.md
