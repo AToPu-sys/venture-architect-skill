@@ -2,7 +2,7 @@
 
 **Production anti-slop skill for Claude Code, Cursor, Windsurf, Codex, and Claude.ai**
 
-Turns an LLM from a generator of generic startup ideas into a disciplined venture filter: live pain mining, willingness-to-pay evidence, Big Tech / saturation checks, creative but constrained synthesis, design-system coherence, and 48-hour MVP blueprints.
+Turns an LLM from a generator of generic startup ideas into a disciplined venture filter: live pain mining, willingness-to-pay evidence, originality and competitor checks, creative but constrained synthesis, design-system coherence, and 48-hour MVP blueprints.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![GitHub stars](https://img.shields.io/github/stars/AToPu-sys/venture-architect-skill?style=social)](https://github.com/AToPu-sys/venture-architect-skill)
@@ -42,7 +42,7 @@ npx skills add AToPu-sys/venture-architect-skill
 1     Live pain & WTP mining
 1.5   Evidence quality gate
 2     Creative synthesis + wedge + system principles
-3     Death Gauntlet (slop → Big Tech → scorecard → feasibility)
+3     Death Gauntlet (slop → originality → Big Tech → scorecard → feasibility)
 3.5   Red-team + design taste + system coherence
 4     Blueprint × 2 max (or honest zero)
 ```
