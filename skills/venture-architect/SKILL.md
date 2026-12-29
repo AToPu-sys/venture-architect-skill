@@ -40,7 +40,7 @@ Preferred product surfaces: CLI, browser extension, background worker, webhook, 
 |-------|------------|
 | 1 | `pain-mining-queries.md` |
 | 2 | `creative-synthesis.md`, `wedge-frameworks.md`, `successful-wedges.md`, `design-systems.md` |
-| 3 | `slop-graveyard.md`, `kill-signals.md` |
+| 3 | `slop-graveyard.md`, `originality-anti-slop.md`, `kill-signals.md` |
 | 3.5 | `design-taste.md`, `design-systems.md`, `kill-signals.md` |
 | 4 | `quality-bar.md`, `distribution-channels.md`, `validation-scripts.md`, `pricing-psychology.md`, `monetization-patterns.md`, `48h-mvp-stacks.md` |
 
@@ -100,7 +100,7 @@ Search for: GitHub traction on the same job, Product Hunt last 24 months, 2025�
 
 Kill if a major platform already owns the core job at “good enough” quality, or if ≥ 5 strong free alternatives exist.
 
-### 3.3 Scorecard (hard floors)
+### 3.4 Scorecard (hard floors)
 
 Score 1–10. **Failing any floor kills the idea.**
 
@@ -114,7 +114,7 @@ Score 1–10. **Failing any floor kills the idea.**
 | Distinctiveness | ≥ 6 | Point of view; not template SaaS/CLI |
 | System Coherence | ≥ 6 | Principles + constraints actually govern decisions |
 
-### 3.4 Feasibility kill
+### 3.5 Feasibility kill
 Needs a team, heavy model training, complex multi-tenant from day one, or clearly > 48h for a strong solo → kill.
 
 ---
