@@ -95,7 +95,13 @@ Eliminate immediately on failure. Order matters.
 ### 3.1 Slop & pattern kill
 Match or near-match in `slop-graveyard.md` or clear neuroslop shape → kill. Apply `kill-signals.md`.
 
-### 3.2 Big Tech & saturation
+### 3.2 Originality & anti-slop
+
+Apply `originality-anti-slop.md` before scoring. Strip the pitch to customer, job, mechanism, and outcome; search the job and likely substitutes using current sources; compare the closest matches on substance. A new label, AI wrapper, or cosmetic feature difference does not count as a wedge.
+
+If the concept is a near-duplicate, say so and either redesign around a consequential, evidenced difference or kill it. Re-check the strongest redesign. Report closest matches, links, search scope, uncertainty, and whether the idea survived. Never claim global originality or infer absence from a weak search. Mark important claims as observed, inferred, or untested; do not fabricate demand, quotations, market size, or pricing evidence.
+
+### 3.3 Big Tech & saturation
 Search for: GitHub traction on the same job, Product Hunt last 24 months, 2025–2026 features from major platforms (OpenAI, Anthropic, Google, Apple, Microsoft, Meta, Notion, Linear, Atlassian, etc.), native OS/browser capabilities.
 
 Kill if a major platform already owns the core job at “good enough” quality, or if ≥ 5 strong free alternatives exist.
@@ -151,8 +157,8 @@ Per-axis scores; confirm all floors passed.
 **Evidence**  
 3–5 specific signals (quotes, counts, workarounds). No vague “people struggle with X”.
 
-**Competitor Gap & Wedge**  
-Who exists; exact narrow advantage; creative move used.
+**Originality & Competitor Gap**  
+Closest matches with links; exact overlap; search scope and uncertainty; decision to keep, redesign, or kill. Name the evidence-backed wedge and creative move used.
 
 **System Principles**  
 2–4 governing rules + what the product refuses to become.
