@@ -76,8 +76,10 @@ Inspect high-star stagnant repos: issue 👍 counts, paid-support asks, forks.
 
 ## Agent rules
 
-1. ≥ 6 targeted searches before synthesis.
-2. Prefer quotes, counts, dates over paraphrases.
-3. “Complains” ≠ “pays or burns time weekly”. Only the latter supports WTP.
-4. Keep 4–6 concrete evidence items per cluster for the blueprint.
-5. Adapt queries to the domain; generic queries produce generic ideas.
+1. Treat these as query patterns, not a mandatory platform list or search quota. Search enough to answer the decision at hand; stop when additional searches are unlikely to change the conclusion.
+2. Search in the customer's own language and the relevant geography. Add English queries where useful; do not assume English-language communities represent the whole market.
+3. Prefer primary, dated, contextual evidence. Follow search results to the original post, issue, product, pricing, or changelog. A snippet is a lead, not verification.
+4. Keep evidence strength explicit: expressed frustration, repeated workaround, time or money spent, trial, purchase, and renewal are not interchangeable signals.
+5. Complaints do not prove willingness to pay. A workaround proves effort, not that the user will buy this proposed product.
+6. Avoid double-counting reposts, copied threads, and comments reacting to the same anecdote as independent signals.
+7. Adapt queries to the domain. Record what was searched and what meaningful gaps remain; never fabricate quotes, counts, recency, or customer intent.
