@@ -14,9 +14,9 @@ Turns an LLM from a generator of generic startup ideas into a disciplined ventur
 | Goal | How |
 |------|-----|
 | Fewer, better ideas | Hard evidence gates + Death Gauntlet |
-| Real demand | Mandatory live search for pain + WTP signals |
+| Evidence quality | Research depth matched to the decision; proxies are not treated as purchases |
 | Shipability | Solo-founder 48h feasibility floor |
-| Non-generic products | Creative synthesis + design taste + system principles |
+| Non-generic products | Originality checks + creative synthesis + design taste + system principles |
 | Monetization realism | Pricing tied to observed WTP + first-10-users playbook |
 | Kill discipline | Explicit kill criteria on every blueprint |
 
